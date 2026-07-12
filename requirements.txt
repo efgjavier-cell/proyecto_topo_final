@@ -1,13 +1,7 @@
-import streamlit as st
-import pandas as pd
-import numpy as np
-import plotly.graph_objects as go
-import matplotlib.pyplot as plt
-from scipy.spatial import Delaunay
-from scipy.spatial.distance import cdist
-from scipy.interpolate import griddata, CubicSpline
-import sqlite3
-import math
-import os
-import tempfile
-from fpdf import FPDF
+streamlit
+pandas
+numpy
+plotly
+scipy
+matplotlib
+fpdf
